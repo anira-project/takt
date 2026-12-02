@@ -1,0 +1,13 @@
+/* Code blocks as on the anira site (github-dark). */
+code,
+pre,
+.highlight pre {
+  background-color: #161b22 !important;
+  color: #c9d1d9 !important;
+  font-family: var(--sy-f-mono, "Fira Mono", "Consolas", "Monaco", monospace) !important;
+}
+
+:root {
+  --syntax-pre-bg: #0d1117;
+}
+
